@@ -1,0 +1,2 @@
+Python is great. Python is simple, and Go is fast.
+I am learning Python and Go every day.
